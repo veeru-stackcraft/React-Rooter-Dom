@@ -3,10 +3,10 @@ export default function Home() {
     <div className="about">
       <h2>About Page</h2>
       <p>
-        Allu Arjun and Trivikram had historically formed a significant
-        partnership as they’ve delivered multiple blockbusters back to back.
-        Their upcoming collaboration is already in the news and let’s have a
-        look into the same. Hot talk around the Trivikram and Allu Arjun
+        ABOUT PAGE: Allu Arjun and Trivikram had historically formed a
+        significant partnership as they’ve delivered multiple blockbusters back
+        to back. Their upcoming collaboration is already in the news and let’s
+        have a look into the same. Hot talk around the Trivikram and Allu Arjun
         combination is once again creating strong buzz in the film industry.
         According to earlier reports, Trivikram had initially developed a
         powerful story set in a mythological fantasy backdrop with Allu Arjun in
