@@ -1,6 +1,3 @@
-import { useState } from "react";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "/vite.svg";
 import "./App.css";
 import {
   createBrowserRouter,
@@ -17,6 +14,8 @@ import HelpLayout from "./layouts/HelpLayout";
 import Faq from "./pages/help/Faq";
 import Contact from "./pages/help/Contact";
 import NotFound from "./pages/NotFound";
+import CareersLayout from "./layouts/CareersLayout";
+import Careers from "./pages/Careers";
 
 const router = createBrowserRouter(
   createRoutesFromElements(
@@ -28,6 +27,10 @@ const router = createBrowserRouter(
       <Route path="help" element={<HelpLayout />}>
         <Route path="faq" element={<Faq />} />
         <Route path="contact" element={<Contact />} />
+      </Route>
+      {/* Loader Component  */}
+      <Route path="careers" element={<CareersLayout />}>
+        <Route index element={<Careers />} />
       </Route>
       {/* Not found page Router*/}
       <Route path="*" element={<NotFound />} />
